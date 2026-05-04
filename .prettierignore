@@ -1,0 +1,6 @@
+.husky
+
+worker-configuration.d.ts
+drizzle_migrations
+wrangler.toml
+src/d1/schema/auth.sql.ts
